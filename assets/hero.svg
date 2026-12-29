@@ -29,11 +29,20 @@
     </clipPath>
 
     <!-- one gothic corner flourish, mirrored into all four corners -->
-    <g id="corner" fill="none" stroke="#B98F4A" stroke-width="2.5" stroke-linecap="round">
-      <path d="M6,78 C6,40 40,6 78,6"/>
-      <path d="M6,78 C6,58 11,49 21,47 C31,45 37,53 33,59 C30,63 24,62 24,57"/>
-      <path d="M50,7 C57,13 65,17 73,18"/>
-      <path d="M7,52 C15,49 21,43 24,34"/>
+    <g id="corner">
+      <path d="M4,92 C4,48 48,4 92,4" fill="none" stroke="#B98F4A" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M11,92 C11,55 55,11 92,11" fill="none" stroke="#5E492C" stroke-width="1" stroke-linecap="round"/>
+      <path d="M4,92 C4,72 8,60 19,56 C29,52 35,58 32,63 C29,67 24,66 24,62" fill="none" stroke="#C9A45C" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M10,80 C16,72 23,66 31,62 C27,69 21,76 16,83 C14,83 11,82 10,80 Z" fill="#B98F4A" fill-opacity="0.4" stroke="#E9C877" stroke-width="1"/>
+      <path d="M13,64 C18,58 25,53 32,50 C29,56 24,61 19,66 Z" fill="#C9A45C" fill-opacity="0.35" stroke="#B98F4A" stroke-width="0.9"/>
+      <path d="M32,50 C42,44 54,40 66,41" fill="none" stroke="#C9A45C" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M52,42 C55,37 60,34 66,34 C63,39 59,43 55,46 Z" fill="#C9A45C" fill-opacity="0.5" stroke="#B98F4A" stroke-width="1"/>
+      <path d="M57,5 C63,12 72,17 82,18 C75,22 66,22 59,19" fill="none" stroke="#C9A45C" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M36,13 C42,17 49,19 56,19 C50,23 43,23 37,20 Z" fill="#C9A45C" fill-opacity="0.42" stroke="#B98F4A" stroke-width="0.9"/>
+      <path d="M70,7 C74,10 78,12 83,13 C79,16 74,16 70,14 Z" fill="#8A6A3A" fill-opacity="0.5" stroke="#B98F4A" stroke-width="0.8"/>
+      <path d="M7,58 C15,55 22,49 25,40 C26,36 25,32 22,30" fill="none" stroke="#6B5231" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="21" cy="29" r="2.1" fill="#E9C877"/>
+      <circle cx="32" cy="50" r="1.6" fill="#E9C877"/>
     </g>
   </defs>
 

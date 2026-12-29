@@ -12,18 +12,26 @@
   <polygon points="12,5 228,5 235,12 235,42 228,49 12,49 5,42 5,12"
            fill="none" stroke="#4A3A26" stroke-width="1"/>
 
+  <!-- corner studs -->
+  <g fill="#C9A45C">
+    <path d="M5.5,2.8 L8.2,5.5 L5.5,8.2 L2.8,5.5 Z"/>
+    <path d="M234.5,2.8 L237.2,5.5 L234.5,8.2 L231.8,5.5 Z"/>
+    <path d="M5.5,45.8 L8.2,48.5 L5.5,51.2 L2.8,48.5 Z"/>
+    <path d="M234.5,45.8 L237.2,48.5 L234.5,51.2 L231.8,48.5 Z"/>
+  </g>
+
   <!-- rivet gems -->
   <circle cx="120" cy="1" r="3.5" fill="#B3151A" stroke="#C9A45C" stroke-width="1.2"/>
   <circle cx="120" cy="53" r="3.5" fill="#B3151A" stroke="#C9A45C" stroke-width="1.2"/>
 
   <!-- projects grid icon -->
-  <g transform="translate(46,19)" fill="#C9A45C">
+  <g transform="translate(46.5,18.5)" fill="#C9A45C">
     <rect x="0" y="0" width="7.5" height="7.5" rx="1.5"/>
     <rect x="9.5" y="0" width="7.5" height="7.5" rx="1.5"/>
     <rect x="0" y="9.5" width="7.5" height="7.5" rx="1.5"/>
     <rect x="9.5" y="9.5" width="7.5" height="7.5" rx="1.5" fill-opacity="0.55"/>
   </g>
 
-  <text x="74" y="33" font-family="Georgia, 'Times New Roman', serif"
+  <text x="73.5" y="33" font-family="Georgia, 'Times New Roman', serif"
         font-size="17" fill="#F3E9D7">Browse projects</text>
 </svg>

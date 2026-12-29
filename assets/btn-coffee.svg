@@ -12,12 +12,20 @@
   <polygon points="12,5 234,5 241,12 241,42 234,49 12,49 5,42 5,12"
            fill="none" stroke="#4A3A26" stroke-width="1"/>
 
+  <!-- corner studs -->
+  <g fill="#C9A45C">
+    <path d="M5.5,2.8 L8.2,5.5 L5.5,8.2 L2.8,5.5 Z"/>
+    <path d="M240.5,2.8 L243.2,5.5 L240.5,8.2 L237.8,5.5 Z"/>
+    <path d="M5.5,45.8 L8.2,48.5 L5.5,51.2 L2.8,48.5 Z"/>
+    <path d="M240.5,45.8 L243.2,48.5 L240.5,51.2 L237.8,48.5 Z"/>
+  </g>
+
   <!-- rivet gems -->
   <circle cx="123" cy="1" r="3.5" fill="#B3151A" stroke="#C9A45C" stroke-width="1.2"/>
   <circle cx="123" cy="53" r="3.5" fill="#B3151A" stroke="#C9A45C" stroke-width="1.2"/>
 
   <!-- coffee cup icon -->
-  <g transform="translate(46,15)" stroke="#C9A45C" stroke-width="1.6" fill="none"
+  <g transform="translate(51.25,19.5)" stroke="#C9A45C" stroke-width="1.6" fill="none"
      stroke-linecap="round" stroke-linejoin="round">
     <path d="M6,1 v-3"/>
     <path d="M11,1 v-3"/>
@@ -26,6 +34,6 @@
     <path d="M0,17 h15"/>
   </g>
 
-  <text x="70" y="33" font-family="Georgia, 'Times New Roman', serif"
+  <text x="76.25" y="33" font-family="Georgia, 'Times New Roman', serif"
         font-size="17" fill="#F3E9D7">Buy me a coffee</text>
 </svg>
