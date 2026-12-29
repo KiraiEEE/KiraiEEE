@@ -1,1 +1,5 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/NdBd3d1n/2970.gif" alt="2970" border="0"></a>
+![banner](assets/hero.svg)
+
+[![Buy me a coffee](assets/btn-coffee.svg)](https://kiraieee.github.io) [![Browse projects](assets/btn-projects.svg)](https://kiraieee.github.io)
+
+![Projects brief](assets/projects-brief.svg)
